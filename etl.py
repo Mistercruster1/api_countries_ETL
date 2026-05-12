@@ -5,6 +5,7 @@ import logging
 from datetime import datetime
 import os
 
+# ERROR CORREGIDO: faltaba el paréntesis de cierre ")" en basicConfig
 logging.basicConfig(
     level=logging.INFO,
     format="%(asctime)s [%(levelname)s] %(message)s"
